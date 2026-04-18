@@ -1,8 +1,11 @@
 # Secret Sync – Run Summary
 
-> **Warning:** This run routed one or more Key Vault items to **GitHub environment variables** (not secrets). Variables are **not masked** like secrets in GitHub UI/logs; treat them as non-sensitive and review repository access.
-
 > [!WARNING]
+> **Variables were used in this run**
+>
+> This run routed one or more Key Vault items to **GitHub environment variables** (not secrets).
+> Variables are **not masked** like secrets in GitHub UI/logs; treat them as non-sensitive and review repository access.
+>
 > **Hybrid routing migration active**
 >
 > This run accepted both legacy name-based routing and tag-based routing.
